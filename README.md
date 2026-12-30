@@ -2,9 +2,11 @@
 
 # 被盗开源模型真是哈基米4 Carbon 吗？
 
+**Gemini 4 Carbon 的部分代码确实被盗了，权重是否被盗仍未证实。** [谷歌公告](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)和 [Alphabet 的 8-K 报告](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm)确认攻击者复制了代码，均未说明是否取得了模型权重。截至 2026 年 12 月 30 日，未见谷歌宣布开源 Gemini 4 Carbon 或公开发布其训练权重。即使有人泄露了真实权重，也不等于模型已经开源。
+
 **这份上传内容极不可能是 Gemini 4 Carbon 训练完成后的完整权重。** 用 NumPy 的伪随机数生成器就能重建抽查分片的全部张量数据，连第 1 个分片里的词嵌入和注意力权重也能复现。加入原始文件头后，整文件的 SHA-256 校验值与 Hugging Face 公布的记录完全一致。
 
-本次核验针对 2026 年 12 月 30 日查看的 [ryo19731101/Futago-4-Carbon 指定版本](https://huggingface.co/ryo19731101/Futago-4-Carbon/tree/6936f3f0a4910461f8d67004a26d8339d93ed8cd)。[谷歌公告](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)确认了代码失窃，未说明权重是否外泄。这个仓库的内容无法证明失窃范围。
+本次核验针对 2026 年 12 月 30 日查看的 [ryo19731101/Futago-4-Carbon 指定版本](https://huggingface.co/ryo19731101/Futago-4-Carbon/tree/6936f3f0a4910461f8d67004a26d8339d93ed8cd)。这次核验无法判断攻击者从谷歌拿走了什么。
 
 > **安全建议**　别随便加载未知文件。本项目只提供核验代码、摘要记录和统计证明，不含模型权重。
 
