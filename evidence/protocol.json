@@ -1,0 +1,11 @@
+{
+  "repository": "ryo19731101/Futago-4-Carbon",
+  "revision": "6936f3f0a4910461f8d67004a26d8339d93ed8cd",
+  "population": "331 shard labels from 1 to 331 inclusive in this frozen inventory",
+  "selection": "9 independent uniform draws with replacement. Retain duplicates and overlaps with exploratory IDs. No extra attempts at selecting a sample.",
+  "rule": "secrets.randbelow(331) + 1 for each draw",
+  "outcome": "Reproduce the published LFS SHA-256 using the exact header and NumPy 2.2.3 PCG64 seeded with 41 + shard number. 64 MiB blocks, magnitude then sign as in the five exploratory shards.",
+  "missing": "Retry transport errors on the same IDs only. Unresolved or unmatched outcomes count as failures. Never replace an ID.",
+  "procedure": "If all nine match, return the largest L in 1..331 with 20*(L-1)^9 <= 331^9. Otherwise report only the trivial lower bound zero. One sided 95% coverage for count of matching shard files. No posterior or inference about Google.",
+  "created_utc": "2026-12-30T06:44:53.580449+00:00"
+}

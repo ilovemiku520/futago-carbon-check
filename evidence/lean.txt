@@ -1,0 +1,19 @@
+lean --version
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+lean Confidence.lean
+'Audit.population_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.all_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.total_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.boundary' does not depend on any axioms
+'Audit.threshold' depends on axioms: [propext, Quot.sound]
+'Audit.largest_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.percentage' does not depend on any axioms
+'Audit.miss_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.risk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.partition' depends on axioms: [propext, Quot.sound]
+'Audit.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.design_check' does not depend on any axioms
+Exit status 0
